@@ -1,0 +1,23 @@
+# 基础
+numpy
+pandas
+matplotlib
+jupyter
+
+# 数据
+yfinance
+pandas-datareader   # FRED 宏观数据
+pyarrow             # parquet 缓存
+
+# 图表
+mplfinance
+plotly
+
+# 测试
+pytest
+
+# 后续阶段再装（避免一开始装太多）：
+# pandas-ta        阶段 3：指标对照
+# backtesting      阶段 6：回测交叉验证
+# scipy            阶段 5/8：统计
+# MetaTrader5      阶段 9：模拟盘（仅 Windows，注意 Python 版本兼容）
